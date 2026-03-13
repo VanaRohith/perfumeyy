@@ -1,0 +1,80 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    background-color: rgb(209, 204, 208);
+    
+}
+
+nav{
+    background-color: rgb(78, 7, 7);
+    color: aliceblue;
+    padding: 15px;
+    margin: 5px;
+    border-radius: 8px;
+
+}
+li,h1,ul{
+    display: inline;
+}
+.c{
+    padding-bottom: 15px;
+}
+.c{
+    margin-left: 20px;
+}
+
+ul{
+    margin-left: 80%;
+    cursor: pointer;
+}
+li:hover{
+color: rgb(238, 209, 156);
+}
+
+input{
+    width: 60%;
+    border-radius: 5px;
+    background-color: rgb(238, 236, 236);
+    border-width: 5px;
+    border-style: solid;
+    height: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium; 
+}
+.search{
+    padding: 15px;
+    text-align: center;
+    margin: 15px;
+    
+}   
+.box
+{
+margin: 15px;
+padding: 10px;
+width: 190px;
+display: inline-block;
+border-width: 5px;
+border-color: black;
+border-style: solid;
+cursor: pointer;
+font-family: Arial, Helvetica, sans-serif;
+font-size: medium;
+
+}
+.product{
+    text-align: center;
+    margin: 15px;
+}
+.box:hover{
+    color: aliceblue;
+    background-color:rgb(78, 7, 7);
+}
+.about{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+
+}
